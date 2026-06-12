@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Generated vector store artifacts (regenerate with src/ingest.py)
+vectorstore/*.npy
+vectorstore/*.pkl
